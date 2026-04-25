@@ -1,0 +1,21 @@
+🚀 Excited to share my Machine Learning Internship Task 2 project with Future Interns!
+
+I built a Support Ticket Classification System that automatically classifies customer support tickets and assigns priority levels such as High, Medium, and Low.
+
+🔹 What I built:
+A machine learning model that reads customer ticket text and predicts:
+✅ Ticket category  
+✅ Priority level  
+✅ Support team response urgency  
+
+🔹 Tech Stack:
+Python, Pandas, Scikit-learn, TF-IDF Vectorizer, Logistic Regression, Matplotlib
+
+🔹 Key Learnings:
+Through this task, I learned how NLP can be used in real-world customer support systems to reduce manual work and improve response time. I also practiced text preprocessing, feature extraction, model training, evaluation, and confusion matrix analysis.
+
+GitHub Repository: <paste your GitHub link here>
+
+Thank you Future Interns for this learning opportunity!
+
+#MachineLearning #Python #NLP #Internship #FutureInterns #ScikitLearn #ArtificialIntelligence

@@ -1,0 +1,32 @@
+# Project Explanation for Viva / Interview
+
+## 1. What is this project?
+This project is a Support Ticket Classification System. It takes customer support messages as input and predicts the ticket category and priority level.
+
+## 2. Why is this project useful?
+In companies, support teams receive many customer complaints and queries. Manually checking every ticket takes time. This system helps by automatically classifying tickets and finding urgent issues.
+
+## 3. What ML technique did you use?
+I used Natural Language Processing with TF-IDF feature extraction and Logistic Regression classification.
+
+## 4. What is TF-IDF?
+TF-IDF converts text into numerical values. It gives more importance to meaningful words and less importance to common words.
+
+## 5. What is Logistic Regression?
+Logistic Regression is a supervised machine learning algorithm used for classification. In this project, it classifies ticket category and priority.
+
+## 6. What are the steps?
+1. Load dataset
+2. Clean text
+3. Convert text to numbers using TF-IDF
+4. Train classification models
+5. Evaluate using accuracy and classification report
+6. Test with new ticket messages
+7. Save trained models
+
+## 7. What are the outputs?
+The system predicts:
+- Ticket category
+- Ticket priority
+- Confusion matrix
+- Classification report
